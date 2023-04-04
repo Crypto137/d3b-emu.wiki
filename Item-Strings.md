@@ -1,4 +1,4 @@
-Diablo III Beta item strings for build 7447. Originally posted on D3Inferno.
+This page lists item strings for build 7447. Originally posted on D3Inferno.
 
 | Version | Non-NLS Key                                               | Description #1                                               | Description #2                                                                                                             | 
 |---------|--------------------------------------------------|-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------| 
