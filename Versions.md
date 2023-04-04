@@ -1,7 +1,7 @@
 This pages lists all known versions of Diablo III Beta.
 
 ## 0.2.0.6887
-* Early beta build shown to press in July 2011.
+* Early beta build shown to the press in July 2011.
 ## 0.2.0.7162
 * Initial build uploaded to CDN.
 ## 0.2.0.7200
