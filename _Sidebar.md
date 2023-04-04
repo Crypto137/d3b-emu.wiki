@@ -11,6 +11,7 @@
 * [[Power SNO]]
 * [[Scene SNO]]
 ### Strings
+* [[Attribute Description Strings]]
 * [[Item Strings]]
 * [[Monster Strings]]
 * [[Power Strings]]
