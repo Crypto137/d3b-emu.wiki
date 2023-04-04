@@ -1,5 +1,7 @@
 This page lists item strings for build 7447. Originally posted on D3Inferno.
 
+These keys can be used with the !item command to spawn items.
+
 | Version | Non-NLS Key                                               | Description #1                                               | Description #2                                                                                                             | 
 |---------|--------------------------------------------------|-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------| 
 | 1       | A1SaveBlacksmithReward                           | Damaged Chestpiece                                  |                                                                                                                   | 
