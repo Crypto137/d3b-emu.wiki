@@ -1,4 +1,4 @@
-This page lists monster strings for build 7728 (Beta Patch 5). This is slightly newer than the version this emulator is made for, but most of it should still be valid. Originally posted on D3Inferno.
+This page lists monster strings for build 7728 (Beta Patch 5). This is slightly newer than the version this emulator is made for, but most of it should still be valid. Originally posted on [D3Inferno](http://web.archive.org/web/20111119040959/http://www.d3inferno.com/mpq/stl/Monsters.stl.html).
 
 | Version | Non-NLS Key                                               | Description                               | 
 |---------|-----------------------------------------------------------|-------------------------------------------| 
