@@ -1,4 +1,4 @@
-Diablo III Beta monster strings for build 7728 (Beta Patch 5). This is slightly newer than the version this emulator is made for, but most of it should still be valid. Originally posted on D3Inferno.
+This page lists monster strings for build 7728 (Beta Patch 5). This is slightly newer than the version this emulator is made for, but most of it should still be valid. Originally posted on D3Inferno.
 
 | Version | Non-NLS Key                                               | Description                               | 
 |---------|-----------------------------------------------------------|-------------------------------------------| 
