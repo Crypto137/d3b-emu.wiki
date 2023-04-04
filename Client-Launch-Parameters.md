@@ -1,4 +1,4 @@
-This page lists all launch parameters that can be used with Diablo III.exe.
+This page lists launch parameters that can be used with Diablo III.exe.
 
 | Parameter                    | Description                                            | 
 |------------------------------|--------------------------------------------------------| 
