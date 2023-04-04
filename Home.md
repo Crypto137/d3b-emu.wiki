@@ -3,6 +3,7 @@ Welcome to the d3b-emu wiki!
 ## General
 * [[Versions]]
 * [[Launch Parameters]]
+* [[Server Commands]]
 
 ## Data
 ### SNO
