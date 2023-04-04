@@ -1,4 +1,4 @@
-This pages lists all known versions of Diablo III Beta.
+This pages lists all known versions of the Diablo III Beta client.
 
 ## 0.2.0.6887
 * Early beta build shown to the press in July 2011.
