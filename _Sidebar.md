@@ -1,6 +1,7 @@
 ## General
 * [[Versions]]
 * [[Launch Parameters]]
+* [[Server Commands]]
 
 ## Data
 ### SNO
