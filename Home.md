@@ -18,3 +18,6 @@ Welcome to the d3b-emu wiki!
 * [[Item Strings]]
 * [[Monster Strings]]
 * [[Power Strings]]
+
+## Misc
+* [[Beta Gameplay Videos]]
