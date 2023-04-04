@@ -1,12 +1,18 @@
 This page lists links to beta gameplay videos that can be used as references for development.
 
 ## Barbarian
+* [Force Gaming - Diablo 3 Beta - Barbarian Let's Play: ForceBarb - Part 1](https://www.youtube.com/watch?v=dHLzcl7IwxM)
+* [Force Gaming - Diablo 3 Beta - Barbarian Let's Play: ForceBarb - Part 2](https://www.youtube.com/watch?v=0kIGEt5iYfQ)
+* [Force Gaming - Diablo 3 Beta - Barbarian Let's Play: ForceBarb - Part 3](https://www.youtube.com/watch?v=5BHPWb4T5XI)
 * [synark123 - Diablo 3 Beta Barbarian Skeleton King](https://www.youtube.com/watch?v=cCh1sL-nfQ8)
 * [synark123 - Diablo 3 Beta Barbarian Dual-Wield Frenzy](https://www.youtube.com/watch?v=zSij8obEFSA)
 * [synark123 - Diablo 3 Beta full party](https://www.youtube.com/watch?v=VoScAviHoDQ)
 
 ## Demon Hunter
 * [Diablo3Champion - Diablo 3 Beta - Demon Hunter Skills Level 1-12 1080p HD](https://www.youtube.com/watch?v=b2vcMR-RlqQ)
+* [Force Gaming - Diablo 3 Beta - Demon Hunter Let's Play: ForceHunt - Part 1](https://www.youtube.com/watch?v=9R6VsXmBntE)
+* [Force Gaming - Diablo 3 Beta - Demon Hunter Let's Play: ForceHunt - Part 2](https://www.youtube.com/watch?v=9r4BGS2AyVk)
+* [Force Gaming - Diablo 3 Beta - Demon Hunter Let's Play: ForceHunt - Part 3](https://www.youtube.com/watch?v=HIyuyUEK5fY)
 * [synark123 - Diablo 3 Beta Demon Hunter](https://www.youtube.com/watch?v=4gQHuRqLGP8)
 * [synark123 - Diablo 3 Beta HQ demon hunter](https://www.youtube.com/watch?v=TiCwATxb0a0)
 * [synark123 - Diablo 3 Beta Co-op Skeleton King](https://www.youtube.com/watch?v=64645T7EloY)
@@ -14,6 +20,9 @@ This page lists links to beta gameplay videos that can be used as references for
 ## Monk
 * [Diablo3Champion - Diablo 3 Friends & Family Beta Gameplay Footage 1080p HD - Monk Kills King Leoric](https://www.youtube.com/watch?v=M3SFo8dHVGY)
 * [Diablo3Champion - Diablo 3 Beta - Monk Skills Level 1-12 1080p HD](https://www.youtube.com/watch?v=ZoGGzsHOwjk)
+* [Force Gaming - Diablo 3 Beta - Monk Let's Play: ForceMonk - Part 1](https://www.youtube.com/watch?v=VKQ6Ynp7jsk)
+* [Force Gaming - Diablo 3 Beta - Monk Let's Play: ForceMonk - Part 2](https://www.youtube.com/watch?v=2mjU6n9LlGg)
+* [Force Gaming - Diablo 3 Beta - Monk Let's Play: ForceMonk - Part 3](https://www.youtube.com/watch?v=yuHllSlhzeI)
 * [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 1](https://www.youtube.com/watch?v=5WCbBq8nsGo)
 * [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 2](https://www.youtube.com/watch?v=031KH05Lk1k)
 * [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 3](https://www.youtube.com/watch?v=Tg2DgCqBUgs)
@@ -27,6 +36,12 @@ This page lists links to beta gameplay videos that can be used as references for
 
 ## Witch Doctor
 * [Diablo3Champion - Diablo 3 Witch Doctor Skills - F&F Beta 1080p HD](https://www.youtube.com/watch?v=7-Rw39Gty70)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: ForceDoctor - Part 1](https://www.youtube.com/watch?v=-fLt9sDiwho)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: ForceDoctor - Part 2](https://www.youtube.com/watch?v=aN5nznbTi7Y)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: ForceDoctor - Part 3](https://www.youtube.com/watch?v=wSV_620sKek)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: VoodooMaMaJuJu (Exploration) - Part 1](https://www.youtube.com/watch?v=bCXdtJePZ1I)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: VoodooMaMaJuJu (Exploration) - Part 2](https://www.youtube.com/watch?v=yFb_yUWAmZY)
+* [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: VoodooMaMaJuJu (Exploration) - Part 3](https://www.youtube.com/watch?v=amOQuEEkoWM)
 * [goodgameru - Diablo 3 Beta (Witch Doctor) с Майкером 1 Часть](https://www.youtube.com/watch?v=JOWhT93yz6c)
 * [goodgameru - Diablo 3 Beta (Witch Doctor + Monk + DH) с Майкером Часть 2](https://www.youtube.com/watch?v=jynRjY1pZuA)
 * [synark123 - Diablo 3 Beta Witch Doctor](https://www.youtube.com/watch?v=6SOyz0I5d7w)
@@ -34,6 +49,8 @@ This page lists links to beta gameplay videos that can be used as references for
 
 ## Wizard
 * [Diablo3Champion - Diablo 3 Wizard Skills - F&F Beta 1080p HD](https://www.youtube.com/watch?v=vyb0x0Bukh0)
+* [Force Gaming - Diablo 3 Beta - Wizard Let's Play: ForceWiz - Part 1](https://www.youtube.com/watch?v=eapqzT5cNcU)
+* [Force Gaming - Diablo 3 Beta - Wizard Let's Play: ForceWiz - Part 2](https://www.youtube.com/watch?v=-LPRVNvfFOU)
 * [GameSpot - Diablo III Beta Gameplay Session](https://www.youtube.com/watch?v=TJXK5bDgULs)
 * [IGN - Diablo 3: Beta Walkthrough (Part 1 of 4)](https://www.youtube.com/watch?v=oLRqTZDOjD8)
 * [IGN - Diablo 3: Beta Walkthrough (Part 2 of 4)](https://www.youtube.com/watch?v=heLwmTMihs4)
