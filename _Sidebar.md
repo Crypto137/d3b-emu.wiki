@@ -1,6 +1,6 @@
 ## General
-* [[Versions]]
-* [[Launch Parameters]]
+* [[Client Versions]]
+* [[Client Launch Parameters]]
 * [[Server Commands]]
 
 ## Data
