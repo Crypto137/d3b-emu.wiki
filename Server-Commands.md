@@ -1,6 +1,6 @@
 This page lists commands available in d3b-emu.
 
-Use ''!commands'' in your server console to get a up-to-date list with all server-commands.
+Use ''!commands'' in your server console to get an up-to-date list with all server-commands.
 
 ##  Console Commands
 * !help [command] - short description of syntax and result
