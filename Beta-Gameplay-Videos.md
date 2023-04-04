@@ -11,14 +11,25 @@ This page lists links to beta gameplay videos that can be used as references for
 * [synark123 - Diablo 3 Beta Co-op Skeleton King](https://www.youtube.com/watch?v=64645T7EloY)
 
 ## Monk
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 1](https://www.youtube.com/watch?v=5WCbBq8nsGo)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 2](https://www.youtube.com/watch?v=031KH05Lk1k)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 3](https://www.youtube.com/watch?v=Tg2DgCqBUgs)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 4](https://www.youtube.com/watch?v=0X7X-pSh4oI)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 5](https://www.youtube.com/watch?v=sS8nHhwfVnQ)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 6](https://www.youtube.com/watch?v=lPq-tPHRV_k)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 7](https://www.youtube.com/watch?v=bFmKH0LFwv4)
+* [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 8](https://www.youtube.com/watch?v=22PVWIA9SKY)
 * [synark123 - Diablo 3 Beta Monk](https://www.youtube.com/watch?v=jEAue3PL_4U)
 * [synark123 - Diablo 3 Beta Monk&Witch Doctor coop](https://www.youtube.com/watch?v=7KDLvDVOxZs)
 
 ## Witch Doctor
+* [goodgameru - Diablo 3 Beta (Witch Doctor) с Майкером 1 Часть](https://www.youtube.com/watch?v=JOWhT93yz6c)
+* [goodgameru - Diablo 3 Beta (Witch Doctor + Monk + DH) с Майкером Часть 2](https://www.youtube.com/watch?v=jynRjY1pZuA)
 * [synark123 - Diablo 3 Beta Witch Doctor](https://www.youtube.com/watch?v=6SOyz0I5d7w)
 * [synark123 - Diablo 3 Beta Witch Doctor Fire Bomb](https://www.youtube.com/watch?v=OGel-iICNC4)
 
 ## Wizard
+* [GameSpot - Diablo III Beta Gameplay Session](https://www.youtube.com/watch?v=TJXK5bDgULs)
 * [IGN - Diablo 3: Beta Walkthrough (Part 1 of 4)](https://www.youtube.com/watch?v=oLRqTZDOjD8)
 * [IGN - Diablo 3: Beta Walkthrough (Part 2 of 4)](https://www.youtube.com/watch?v=heLwmTMihs4)
 * [IGN - Diablo 3: Beta Walkthrough (Part 3 of 4)](https://www.youtube.com/watch?v=XyMaIrL5pRs)
