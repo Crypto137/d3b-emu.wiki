@@ -1,4 +1,4 @@
-This page lists item strings for build 7447. Originally posted on D3Inferno.
+This page lists item strings for build 7447. Originally posted on [D3Inferno](http://web.archive.org/web/20111018213052/http://www.d3inferno.com:80/mpq/stl/Items.stl.html).
 
 These keys can be used with the !item command to spawn items.
 
@@ -2189,4 +2189,4 @@ These keys can be used with the !item command to spawn items.
 | 1       | Unique_Helm_009                                  | Natalya's Gaze                                      | Item created by Tony                                                                                              | 
 | 1       | Unique_Helm_010                                  | Tal Rasha's Horadric Crest                          | Item created by Tony                                                                                              | 
 | 7318    | Unique_Helm_011                                  | The Helm of Command                                 | Item created by Tony                                                                                              | 
-| 1       | Unique_Mace_1H_001                               | Echoing Fury                                        |             
+| 1       | Unique_Mace_1H_001                               | Echoing F
