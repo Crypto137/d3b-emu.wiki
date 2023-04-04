@@ -13,6 +13,12 @@ This page lists links to beta gameplay videos that can be used as references for
 
 ## Demon Hunter
 * [AdriaCraft - Diablo 3 - Demon Hunter From Beginning To Skeleton King](https://www.youtube.com/watch?v=gZ9Wtx36St0)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 1](https://www.youtube.com/watch?v=h-irP6BHOn4)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 2](https://www.youtube.com/watch?v=FQ4L7yKzsWQ)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 3](https://www.youtube.com/watch?v=8X2GuIA-tM4)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 4](https://www.youtube.com/watch?v=t6PINqb9f5Q)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 5](https://www.youtube.com/watch?v=worblzwvfjg)
+* [AskJoshy Gaming - Diablo 3 Beta - Demon Hunter Playthrough Part 6](https://www.youtube.com/watch?v=z_Lagnc1B5I)
 * [Diablo3Champion - Diablo 3 Beta - Demon Hunter Skills Level 1-12 1080p HD](https://www.youtube.com/watch?v=b2vcMR-RlqQ)
 * [Force Gaming - Diablo 3 Beta - Demon Hunter Let's Play: ForceHunt - Part 1](https://www.youtube.com/watch?v=9R6VsXmBntE)
 * [Force Gaming - Diablo 3 Beta - Demon Hunter Let's Play: ForceHunt - Part 2](https://www.youtube.com/watch?v=9r4BGS2AyVk)
@@ -26,6 +32,10 @@ This page lists links to beta gameplay videos that can be used as references for
 
 ## Monk
 * [AdriaCraft - Diablo 3 Beta Co-Op Gameplay - Monk, Wizard & Barbarian](https://www.youtube.com/watch?v=ejTG9H0ajOw)
+* [AskJoshy Gaming - Diablo 3 Beta - My First Monk Part 1](https://www.youtube.com/watch?v=rf1rL_wDW0c)
+* [AskJoshy Gaming - Diablo 3 Beta - My First Monk Part 2](https://www.youtube.com/watch?v=zy5ZoSG4njE)
+* [AskJoshy Gaming - Diablo 3 Beta - My First Monk Part 3](https://www.youtube.com/watch?v=ZHQ3fX-TDZw)
+* [AskJoshy Gaming - Diablo 3 Beta - My First Monk Part 4](https://www.youtube.com/watch?v=UFQqP-MEnSE)
 * [Diablo3Champion - Diablo 3 Friends & Family Beta Gameplay Footage 1080p HD - Monk Kills King Leoric](https://www.youtube.com/watch?v=M3SFo8dHVGY)
 * [Diablo3Champion - Diablo 3 Beta - Monk Skills Level 1-12 1080p HD](https://www.youtube.com/watch?v=ZoGGzsHOwjk)
 * [Force Gaming - Diablo 3 Beta - Monk Let's Play: ForceMonk - Part 1](https://www.youtube.com/watch?v=VKQ6Ynp7jsk)
@@ -46,6 +56,7 @@ This page lists links to beta gameplay videos that can be used as references for
 * [synark123 - Diablo 3 Beta Monk&Witch Doctor coop](https://www.youtube.com/watch?v=7KDLvDVOxZs)
 
 ## Witch Doctor
+* [AskJoshy Gaming - Diablo 3 Beta - Witch Doctor Run](https://www.youtube.com/watch?v=vzbYlMK6XFY)
 * [Diablo3Champion - Diablo 3 Witch Doctor Skills - F&F Beta 1080p HD](https://www.youtube.com/watch?v=7-Rw39Gty70)
 * [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: ForceDoctor - Part 1](https://www.youtube.com/watch?v=-fLt9sDiwho)
 * [Force Gaming - Diablo 3 Beta - Witch Doctor Let's Play: ForceDoctor - Part 2](https://www.youtube.com/watch?v=aN5nznbTi7Y)
@@ -82,6 +93,7 @@ This page lists links to beta gameplay videos that can be used as references for
 
 ## Misc
 * [Force Gaming - Diablo 3 Beta - Companions (Scroll of Companion)](https://www.youtube.com/watch?v=omgDr7i14rw)
+* [Force Gaming - Diablo 3 Beta - Enchanted Enemies](https://www.youtube.com/watch?v=9RHupRsh5h4)
 * [Force Gaming - Diablo 3 Beta - Level Randomization (Zones and Dungeons)](https://www.youtube.com/watch?v=_9NLRDAs0YA)
 * [synark123 - Diablo 3 Beta Crafting](https://www.youtube.com/watch?v=onpFkNODsCs)
 * [synark123 - Diablo 3 Beta random event](https://www.youtube.com/watch?v=nr0AFb8BmSk)
