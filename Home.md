@@ -5,6 +5,6 @@ Welcome to the d3b-emu wiki!
 * [[Launch Parameters]]
 
 ## Data
-* [[Items]]
-* [[Monsters]]
-* [[Powers]]
+* [[Item Strings]]
+* [[Monster Strings]]
+* [[Power Strings]]
