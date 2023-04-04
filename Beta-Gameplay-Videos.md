@@ -10,6 +10,8 @@ This page lists links to beta gameplay videos that can be used as references for
 * [synark123 - Diablo 3 Beta Barbarian Skeleton King](https://www.youtube.com/watch?v=cCh1sL-nfQ8)
 * [synark123 - Diablo 3 Beta Barbarian Dual-Wield Frenzy](https://www.youtube.com/watch?v=zSij8obEFSA)
 * [synark123 - Diablo 3 Beta full party](https://www.youtube.com/watch?v=VoScAviHoDQ)
+* [TheWorldstoneKeep - TWSK Diablo 3 Beta Series - Barb -1](https://www.youtube.com/watch?v=rSbr7-PLpVE)
+* [TheWorldstoneKeep - Diablo 3 Beta TWSK Episode 36 The Barbarian](https://www.youtube.com/watch?v=8LsRpBqr328)
 
 ## Demon Hunter
 * [AdriaCraft - Diablo 3 - Demon Hunter From Beginning To Skeleton King](https://www.youtube.com/watch?v=gZ9Wtx36St0)
@@ -54,6 +56,9 @@ This page lists links to beta gameplay videos that can be used as references for
 * [GameFront - Diablo 3 - Diablo 3 Beta Walkthrough - Monk - Part 8](https://www.youtube.com/watch?v=22PVWIA9SKY)
 * [synark123 - Diablo 3 Beta Monk](https://www.youtube.com/watch?v=jEAue3PL_4U)
 * [synark123 - Diablo 3 Beta Monk&Witch Doctor coop](https://www.youtube.com/watch?v=7KDLvDVOxZs)
+* [TheWorldstoneKeep - TWSK Beta Series - Monk-1](https://www.youtube.com/watch?v=L2OGIOtssqk)
+* [TheWorldstoneKeep - TWSK Diablo 3 Beta Series - Monk-2](https://www.youtube.com/watch?v=yb5g-p0RYU8)
+* [TheWorldstoneKeep - TWSK Episode 38 - The Monk](https://www.youtube.com/watch?v=6qSy2puK8hg)
 
 ## Witch Doctor
 * [AskJoshy Gaming - Diablo 3 Beta - Witch Doctor Run](https://www.youtube.com/watch?v=vzbYlMK6XFY)
@@ -69,6 +74,8 @@ This page lists links to beta gameplay videos that can be used as references for
 * [MrTidus1492 - Diablo 3 Beta - Witchdoctor Playthrough](https://www.youtube.com/watch?v=HJkBFRHlkgA)
 * [synark123 - Diablo 3 Beta Witch Doctor](https://www.youtube.com/watch?v=6SOyz0I5d7w)
 * [synark123 - Diablo 3 Beta Witch Doctor Fire Bomb](https://www.youtube.com/watch?v=OGel-iICNC4)
+* [TheWorldstoneKeep - Diablo 3 Beta - TWSK Episode 34 - TWSK Does Beta](https://www.youtube.com/watch?v=JlzpSbkbklo)
+* [TheWorldstoneKeep - Diablo 3 Beta TWSK Episode 35 - The Witch Doctor](https://www.youtube.com/watch?v=kzlhr-yXvcQ)
 
 ## Wizard
 * [AdriaCraft - Diablo 3 Beta - Wizard From Beginning To Skeleton King](https://www.youtube.com/watch?v=qSvmfzul6dA)
@@ -87,6 +94,7 @@ This page lists links to beta gameplay videos that can be used as references for
 * [synark123 - Diablo 3 Beta Wizard Skills](https://www.youtube.com/watch?v=mqBoXVCHbXU)
 * [synark123 - Diablo 3 Beta Melee Wizard(13)](https://www.youtube.com/watch?v=X7mI9OJNIsk)
 * [synark123 - Diablo 3 beta: Wizard & witch doctor skeleton king run](https://www.youtube.com/watch?v=4Nh46TmBPog)
+* [TheWorldstoneKeep - TWSK Episode 37 - The Wizard](https://www.youtube.com/watch?v=sfS7OsA2Ieo)
 
 ## Multiple Classes
 * [Giant Bomb - Quick Look: Diablo III Beta](https://www.youtube.com/watch?v=LqQicob_Y0Y)
@@ -99,3 +107,6 @@ This page lists links to beta gameplay videos that can be used as references for
 * [synark123 - Diablo 3 Beta random event](https://www.youtube.com/watch?v=nr0AFb8BmSk)
 * [synark123 - Diablo 3 Beta Bestiary](https://www.youtube.com/watch?v=qhchBrU4ksw)
 * [synark123 - Diablo 3 Beta Auction House](https://www.youtube.com/watch?v=kzhMngSz_5k)
+* [TheWorldstoneKeep - Diablo 3 - TWSK Episode 33 - The Bet[Error_24000]](https://www.youtube.com/watch?v=pUVeBynSMPk)
+* [TheWorldstoneKeep - TWSK Diablo 3 Beta Series - Black Smith Level Up](https://www.youtube.com/watch?v=jpgfrvfy-rY)
+* [TheWorldstoneKeep - TWSK Diablo 3 Beta Series - Companion Scrolls](https://www.youtube.com/watch?v=pLocY4Vn7Pg)
