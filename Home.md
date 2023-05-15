@@ -15,6 +15,4 @@ Welcome to the d3b-emu wiki!
 * [[Scene SNO]]
 ### Misc
 * [[Client Strings]]
-
-## Misc
 * [[Beta Gameplay Videos]]
