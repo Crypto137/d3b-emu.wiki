@@ -13,11 +13,8 @@ Welcome to the d3b-emu wiki!
 * [[Effect SNO]]
 * [[Power SNO]]
 * [[Scene SNO]]
-### Strings
-* [[Attribute Description Strings]]
-* [[Item Strings]]
-* [[Monster Strings]]
-* [[Power Strings]]
+### Misc
+* [[Client Strings]]
 
 ## Misc
 * [[Beta Gameplay Videos]]
