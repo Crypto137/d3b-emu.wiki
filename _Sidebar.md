@@ -11,11 +11,6 @@
 * [[Effect SNO]]
 * [[Power SNO]]
 * [[Scene SNO]]
-### Strings
-* [[Attribute Description Strings]]
-* [[Item Strings]]
-* [[Monster Strings]]
-* [[Power Strings]]
-
-## Misc
+### Misc
+* [[Client Strings]]
 * [[Beta Gameplay Videos]]
