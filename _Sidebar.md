@@ -3,6 +3,9 @@
 * [[Client Launch Parameters]]
 * [[Server Commands]]
 
+## Game Mechanics
+* [[Skill Runes]]
+
 ## Data
 ### SNO
 * [[Actor SNO]]
